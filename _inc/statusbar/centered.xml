@@ -1,0 +1,55 @@
+<theme>
+   <formatVersion>7</formatVersion>
+   <!-- Status bar: battery, Wi-Fi and clock (added in this version) -->
+   <view name="system, grid">
+      <stackpanel name="xmb-indicators" extra="true">
+         <pos>0.02 0.02</pos>
+         <w>0.3</w>
+         <h>0.05</h>
+         <orientation>horizontal</orientation>
+         <separator>0.012</separator>
+         <zIndex>100</zIndex>
+         <networkIcon name="xmb-network-icon">
+            <maxSize>1 1</maxSize>
+            <color>${textColor}</color>
+            <networkIcon>./_inc/images/indicators/xmb-wifi.png</networkIcon>
+            <planemodeIcon>./_inc/images/indicators/network-icon-off.svg</planemodeIcon>
+         </networkIcon>      </stackpanel>
+<stackpanel name="xmb-clock-panel" extra="true">
+         <pos>0 0.02</pos>
+         <w>0.554</w>
+         <h>0.05</h>
+         <orientation>horizontal</orientation>
+         <reverse>true</reverse>
+         <zIndex>100</zIndex>
+         <clock name="xmb-clock">
+            <color>${textColor}</color>
+            <fontPath>./_inc/fonts/FOT-NewRodin Pro DB.otf</fontPath>
+            <fontSize>0.035</fontSize>
+            <lineSpacing>1</lineSpacing>
+         </clock>
+      </stackpanel>      <stackpanel name="xmb-battery-panel" extra="true">
+         <pos>0 0.02</pos>
+         <w>0.98</w>
+         <h>0.05</h>
+         <orientation>horizontal</orientation>
+         <reverse>true</reverse>
+         <separator>0.012</separator>
+         <zIndex>100</zIndex>
+         <batteryIcon name="xmb-battery-icon">
+            <maxSize>1 1</maxSize>
+            <color>${textColor}</color>
+            <full>./_inc/images/indicators/xmb-battery-full.png</full>
+            <at75>./_inc/images/indicators/xmb-battery-75.png</at75>
+            <at50>./_inc/images/indicators/xmb-battery-50.png</at50>
+            <at25>./_inc/images/indicators/xmb-battery-25.png</at25>
+            <empty>./_inc/images/indicators/xmb-battery-empty.png</empty>
+            <incharge>./_inc/images/indicators/xmb-battery-incharge.png</incharge>
+         </batteryIcon>         <batteryText name="xmb-battery-text">
+            <color>${textColor}</color>
+            <fontPath>./_inc/fonts/FOT-NewRodin Pro DB.otf</fontPath>
+            <fontSize>0.035</fontSize>
+            <lineSpacing>1</lineSpacing>
+         </batteryText>      </stackpanel>
+   </view>
+</theme>

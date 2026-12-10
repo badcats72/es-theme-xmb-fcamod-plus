@@ -1,0 +1,24 @@
+<theme>
+   <formatVersion>7</formatVersion>
+   <!-- Icon style "noir" (black, v2.5.0, from the author's flat-black icons): the system icons, the menu icons and the horizontal line and the text colour come from _inc/icons/noir/. Paths are complete
+        because FCAMOD does not resolve a variable inside another variable. -->
+   <variables>
+      <systemCarouselImagePath>./_inc/icons/noir/controller</systemCarouselImagePath>
+      <systemContentImagePath>./_inc/icons/noir/physical-media</systemContentImagePath>
+      <iconMenuPath>./_inc/icons/noir/menu</iconMenuPath>
+      <lineImage>./_inc/icons/noir/line.png</lineImage>
+      <lineColor>ffffff</lineColor>
+      <iconButtonsPath>./_inc/icons/noir/buttons</iconButtonsPath>
+      <iconGamelistPath>./_inc/icons/noir/gamelist</iconGamelistPath>
+      <iconPlaceholderPath>./_inc/icons/noir/placeholders</iconPlaceholderPath>
+      <maskColor>ffffff8C</maskColor>
+      <systemTint>FFFFFFFF</systemTint>
+      <textColor>000000</textColor>
+      <textColorCC>000000cc</textColorCC>
+      <textColor88>00000088</textColor88>
+      <textColor77>00000077</textColor77>
+      <textGlowColor>00000000</textGlowColor>
+      <textGlowSize>0</textGlowSize>
+      <textGlowOffset>0 0</textGlowOffset>
+   </variables>
+</theme>
