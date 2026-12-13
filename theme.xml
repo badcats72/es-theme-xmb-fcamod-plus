@@ -33,7 +33,6 @@
       <footerButtonsLabel>Footer Buttons</footerButtonsLabel>
       <iconPspLabel>PSP (white)</iconPspLabel>
       <iconNoirLabel>Black</iconNoirLabel>
-      <wallpaper1Label>1 (default)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
       <buttonIconsLabel>Button Icons</buttonIconsLabel>
@@ -122,7 +121,6 @@
       <footerButtonsLabel>Botões do Rodapé</footerButtonsLabel>
       <darkLabel>Escuro</darkLabel>
       <lightLabel>Claro</lightLabel>
-      <wallpaper1Label>1 (padrão)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -144,7 +142,6 @@
       <footerButtonsLabel>Botones del Pie</footerButtonsLabel>
       <darkLabel>Oscuro</darkLabel>
       <lightLabel>Claro</lightLabel>
-      <wallpaper1Label>1 (predeterminado)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -167,7 +164,6 @@
       <iconPspLabel>PSP (blanc)</iconPspLabel>
       <iconNoirLabel>Noir</iconNoirLabel>
       <footerButtonsLabel>Boutons du Bas</footerButtonsLabel>
-      <wallpaper1Label>1 (par défaut)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
       <statusBarLabel>Barre d'état</statusBarLabel>
@@ -213,7 +209,6 @@
       <confirmButtonLabel>Bestätigungstaste (A/B)</confirmButtonLabel>
       <iconStyleLabel>Symbolstil</iconStyleLabel>
       <footerButtonsLabel>Fußzeilen-Tasten</footerButtonsLabel>
-      <wallpaper1Label>1 (Standard)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -234,7 +229,6 @@
       <confirmButtonLabel>Pulsante di Conferma (A/B)</confirmButtonLabel>
       <iconStyleLabel>Stile Icone</iconStyleLabel>
       <footerButtonsLabel>Pulsanti a Piè di Pagina</footerButtonsLabel>
-      <wallpaper1Label>1 (predefinito)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -256,7 +250,6 @@
       <confirmButtonLabel>決定ボタン (A/B)</confirmButtonLabel>
       <iconStyleLabel>アイコンスタイル</iconStyleLabel>
       <footerButtonsLabel>フッターボタン</footerButtonsLabel>
-      <wallpaper1Label>1 (デフォルト)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -278,7 +271,6 @@
       <confirmButtonLabel>확인 버튼 (A/B)</confirmButtonLabel>
       <iconStyleLabel>아이콘 스타일</iconStyleLabel>
       <footerButtonsLabel>하단 버튼</footerButtonsLabel>
-      <wallpaper1Label>1 (기본값)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -300,7 +292,6 @@
       <confirmButtonLabel>Кнопка подтверждения (A/B)</confirmButtonLabel>
       <iconStyleLabel>Стиль значков</iconStyleLabel>
       <footerButtonsLabel>Кнопки внизу</footerButtonsLabel>
-      <wallpaper1Label>1 (по умолчанию)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -322,7 +313,6 @@
       <confirmButtonLabel>确认键 (A/B)</confirmButtonLabel>
       <iconStyleLabel>图标样式</iconStyleLabel>
       <footerButtonsLabel>底部按钮</footerButtonsLabel>
-      <wallpaper1Label>1 (默认)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -344,7 +334,6 @@
       <confirmButtonLabel>確認鍵 (A/B)</confirmButtonLabel>
       <iconStyleLabel>圖示樣式</iconStyleLabel>
       <footerButtonsLabel>底部按鈕</footerButtonsLabel>
-      <wallpaper1Label>1 (預設)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -366,7 +355,6 @@
       <confirmButtonLabel>Bekräftelseknapp (A/B)</confirmButtonLabel>
       <iconStyleLabel>Ikonstil</iconStyleLabel>
       <footerButtonsLabel>Sidfotsknappar</footerButtonsLabel>
-      <wallpaper1Label>1 (standard)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -388,7 +376,6 @@
       <confirmButtonLabel>Przycisk potwierdzenia (A/B)</confirmButtonLabel>
       <iconStyleLabel>Styl ikon</iconStyleLabel>
       <footerButtonsLabel>Przyciski w stopce</footerButtonsLabel>
-      <wallpaper1Label>1 (domyślne)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -410,7 +397,6 @@
       <confirmButtonLabel>Кнопка підтвердження (A/B)</confirmButtonLabel>
       <iconStyleLabel>Стиль значків</iconStyleLabel>
       <footerButtonsLabel>Кнопки внизу</footerButtonsLabel>
-      <wallpaper1Label>1 (за замовчуванням)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -432,7 +418,6 @@
       <confirmButtonLabel>Κουμπί Επιβεβαίωσης (A/B)</confirmButtonLabel>
       <iconStyleLabel>Στυλ Εικονιδίων</iconStyleLabel>
       <footerButtonsLabel>Κουμπιά Υποσέλιδου</footerButtonsLabel>
-      <wallpaper1Label>1 (προεπιλογή)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -454,7 +439,6 @@
       <confirmButtonLabel>Nút xác nhận (A/B)</confirmButtonLabel>
       <iconStyleLabel>Kiểu biểu tượng</iconStyleLabel>
       <footerButtonsLabel>Nút chân trang</footerButtonsLabel>
-      <wallpaper1Label>1 (mặc định)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -476,7 +460,6 @@
       <confirmButtonLabel>Onay Düğmesi (A/B)</confirmButtonLabel>
       <iconStyleLabel>Simge Stili</iconStyleLabel>
       <footerButtonsLabel>Alt Düğmeler</footerButtonsLabel>
-      <wallpaper1Label>1 (varsayılan)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -498,7 +481,6 @@
       <confirmButtonLabel>Bevestigingsknop (A/B)</confirmButtonLabel>
       <iconStyleLabel>Pictogramstijl</iconStyleLabel>
       <footerButtonsLabel>Voettekstknoppen</footerButtonsLabel>
-      <wallpaper1Label>1 (standaard)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -520,7 +502,6 @@
       <confirmButtonLabel>Botó de Confirmació (A/B)</confirmButtonLabel>
       <iconStyleLabel>Estil de les Icones</iconStyleLabel>
       <footerButtonsLabel>Botons del Peu</footerButtonsLabel>
-      <wallpaper1Label>1 (per defecte)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -542,7 +523,6 @@
       <confirmButtonLabel>Vahvistuspainike (A/B)</confirmButtonLabel>
       <iconStyleLabel>Kuvaketyyli</iconStyleLabel>
       <footerButtonsLabel>Alapalkin painikkeet</footerButtonsLabel>
-      <wallpaper1Label>1 (oletus)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -564,7 +544,6 @@
       <confirmButtonLabel>Megerősítő gomb (A/B)</confirmButtonLabel>
       <iconStyleLabel>Ikonstílus</iconStyleLabel>
       <footerButtonsLabel>Lábléc gombjai</footerButtonsLabel>
-      <wallpaper1Label>1 (alapértelmezett)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -586,7 +565,6 @@
       <confirmButtonLabel>Bekreftelsesknapp (A/B)</confirmButtonLabel>
       <iconStyleLabel>Ikonstil</iconStyleLabel>
       <footerButtonsLabel>Bunntekstknapper</footerButtonsLabel>
-      <wallpaper1Label>1 (standard)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -608,7 +586,6 @@
       <confirmButtonLabel>Buton de confirmare (A/B)</confirmButtonLabel>
       <iconStyleLabel>Stil pictograme</iconStyleLabel>
       <footerButtonsLabel>Butoane subsol</footerButtonsLabel>
-      <wallpaper1Label>1 (implicit)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -630,7 +607,6 @@
       <confirmButtonLabel>Potvrzovací tlačítko (A/B)</confirmButtonLabel>
       <iconStyleLabel>Styl ikon</iconStyleLabel>
       <footerButtonsLabel>Tlačítka zápatí</footerButtonsLabel>
-      <wallpaper1Label>1 (výchozí)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -652,7 +628,6 @@
       <confirmButtonLabel>Tombol Konfirmasi (A/B)</confirmButtonLabel>
       <iconStyleLabel>Gaya Ikon</iconStyleLabel>
       <footerButtonsLabel>Tombol Footer</footerButtonsLabel>
-      <wallpaper1Label>1 (bawaan)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -674,7 +649,6 @@
       <footerButtonsLabel>Botões do Rodapé</footerButtonsLabel>
       <darkLabel>Escuro</darkLabel>
       <lightLabel>Claro</lightLabel>
-      <wallpaper1Label>1 (padrão)</wallpaper1Label>
       <ratio169Label>16:9</ratio169Label>
       <ratio219Label>21:9</ratio219Label>
    </variables>
@@ -903,4 +877,6 @@
    <include subset="layout" name="vertical">./_inc/layouts/vertical.xml</include>
    <!-- Game list: PSP XMB style (icon + name on every row; names stay visible while scrolling). -->
    <include>./_inc/gamelist/psp.xml</include>
+   <!-- Frontend clock and battery hidden where the theme status bar works (see the file). Last, after the aspect-ratio files. -->
+   <include>./_inc/statusbar/hide-native.xml</include>
 </theme>

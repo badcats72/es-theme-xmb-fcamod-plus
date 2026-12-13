@@ -1,0 +1,16 @@
+<theme>
+   <formatVersion>7</formatVersion>
+   <!-- Hides the frontend's own clock and battery indicator, replaced by the theme's status bar (_inc/statusbar/).
+        Same condition as the status bar: only the Batocera-family EmulationStation ("gamecarousel" feature), so that
+        EmulationStation-fcamod (ArkOS...), which cannot show the theme's status bar, keeps its clock. -->
+   <feature supported="gamecarousel">
+      <view name="screen">
+         <batteryIndicator name="batteryIndicator">
+            <visible>false</visible>
+         </batteryIndicator>
+         <text name="clock">
+            <visible>false</visible>
+         </text>
+      </view>
+   </feature>
+</theme>

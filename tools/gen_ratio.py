@@ -14,10 +14,12 @@ a bigger one.
   - other widths, maxSize, logoSize  : * k
   - game list rows (gridtile)        : the icon area (padding) * k, the row = grid width - padding,
                                        icon pos/size given in row units = absolute * k / new row
-Usage: gen_ratio.py THEME_DIR NAME RATIO   e.g.  gen_ratio.py theme 3-2 1.5
-       gen_ratio.py THEME_DIR --check       (regenerates 16-9 into /tmp and compares)
+Usage: gen_ratio.py THEME_DIR NAME RATIO   e.g.  gen_ratio.py . 3-2 3/2   (RATIO: 3/2, 3:2 or 1.5)
+       gen_ratio.py THEME_DIR --check       (regenerates the 16-9 files into a temporary folder)
+The footer texts also get an extra gap of 0.02 * (1 - k) from their icons (fix of this version).
 """
-import math, os, re, sys
+import os, re, sys, tempfile
+from fractions import Fraction
 
 def f4(v):
     s = ('%.4f' % v).rstrip('0').rstrip('.')
@@ -198,9 +200,23 @@ def generate(theme, name, ratio, outdir=None):
     wr('_inc/gamelist/psp-vertical-%s.xml' % name, gamelist_file(rd('_inc/gamelist/psp-vertical-4-3.xml'), k, label, 'vertical', 0.517))
     return k
 
-if __name__ == '__main__':
-    if len(sys.argv) == 3 and sys.argv[2] == '--check':
-        generate(sys.argv[1], '16-9', 16 / 9, '/tmp/gencheck')
-        print('written to /tmp/gencheck')
+def parse_ratio(text):
+    """3/2, 3:2 or 1.5 -> float (no eval)"""
+    text = text.strip().replace(":", "/")
+    value = float(Fraction(text))
+    if not 0.2 <= value <= 5:
+        raise ValueError("ratio out of range: %s" % text)
+    return value
+
+if __name__ == "__main__":
+    if len(sys.argv) == 3 and sys.argv[2] == "--check":
+        out = os.path.join(tempfile.gettempdir(), "gencheck")
+        generate(sys.argv[1], "16-9", 16 / 9, out)
+        print("16:9 files regenerated into", out, "- compare them with aspect-ratio-16-9.xml and _inc/*/...-16-9.xml")
+    elif len(sys.argv) == 4 and re.fullmatch(r"[0-9]+-[0-9]+", sys.argv[2]):
+        k = generate(sys.argv[1], sys.argv[2], parse_ratio(sys.argv[3]))
+        print("k =", f4(k))
+        print("Now add \"%s\" to the aspect-ratio lists of theme.xml, _inc/layouts/vertical.xml,\n"
+              "_inc/gamelist/psp.xml and _inc/gamelist/psp-vertical.xml." % sys.argv[2])
     else:
-        print('k =', f4(generate(sys.argv[1], sys.argv[2], float(eval(sys.argv[3])))))
+        sys.exit(__doc__)

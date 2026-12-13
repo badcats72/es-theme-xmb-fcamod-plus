@@ -101,11 +101,33 @@ The colour and gradient versions were made from the original video with FFmpeg; 
 |---|---|---|
 | ROCKNIX | Anbernic RG351P (480x320, 3:2) | ✅ tested on the device |
 | Knulli | Anbernic RG34XX-SP (720x480, 3:2) | ✅ tested on the device |
-| Other EmulationStation-fcamod / Batocera systems | | should work like the original theme, not tested |
+| Batocera | | same EmulationStation family as Knulli, should work, not tested |
+| ArkOS, dArkOS and clones (EmulationStation-fcamod) | R36S... | should work, **without the status bar** (see below), not tested |
+
+**Status bar:** it uses elements that only the Batocera-family EmulationStation has (Batocera, Knulli, ROCKNIX).
+On EmulationStation-fcamod (ArkOS, dArkOS...) the theme detects it, leaves the status bar out and keeps the frontend's
+own clock, as in the original theme.
 
 **Screen formats:** the 3:2 and 4:3 layouts were tested on the real screens above. 1:1, 5:4, 16:10, 5:3, 16:9 and
 21:9 were checked **in simulation only** (EmulationStation running in a window of that format on a 3:2 device), not on a real screen of
 that format. Feedback from owners of such screens is welcome: please [open an issue](../../issues).
+
+## Troubleshooting
+
+| Problem | What to do |
+|---|---|
+| The theme is not in the theme list | `theme.xml` must be directly inside `themes/es-theme-xmb-fcamod-plus/`, not one folder deeper (check after unzipping). Restart EmulationStation or the device after copying. |
+| Two clocks, or no battery / Wi-Fi at the top | On ArkOS-type systems there is no theme status bar (see [Compatibility](#compatibility)); turn the frontend clock on or off in its UI settings. On Batocera, Knulli and ROCKNIX the theme hides the frontend clock itself. |
+| Menus are slow, or the background stays black or stutters | **Theme Configuration → Background Video → Disabled**: the still image of the wallpaper is used instead. Recommended on devices with 1 GB of RAM or less. |
+| The launch sound is cut | **UI Settings → Game Launch Transition → Slide** (with *Instant* the frontend stops the sound right away). |
+| Text or icons go off the screen, or look squeezed | **Theme Configuration → Aspect Ratio**: pick your screen's format (see the list under [Options](#options)). |
+| Black text is hard to read | The *Black* icon style is made for light wallpapers (White, Light Blue, Meadow...). With a dark wallpaper, use *PSP (white)*. For light menus too: **Color Scheme → Light**. |
+| The game list is a plain text list | Set the frontend's **Gamelist View Style** back to **automatic**. |
+| A and B do the wrong thing | **Theme Configuration → Confirm Button (A/B)** only changes the icons shown; swap the buttons themselves in your system's controller settings. |
+| A theme option or wallpaper has no effect | Some frontends apply theme options only after going back to the system list or restarting EmulationStation. |
+| Not enough space on the SD card | The theme takes about 145 MB, mostly the 21 wallpaper videos (about 5 MB each). You can delete the `_inc/background/bg_<number>.mp4` files of the wallpapers you never use (keep the `.png` files and `bg_1.mp4`, the default); do not select those wallpapers afterwards, or set **Background Video** to **Disabled** if you do. |
+
+If something else looks wrong, please [open an issue](../../issues) with your device, system and version, and a photo or screenshot.
 
 ## Known limitations
 

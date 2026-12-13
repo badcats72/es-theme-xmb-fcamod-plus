@@ -1,6 +1,10 @@
 <theme>
    <formatVersion>7</formatVersion>
    <!-- Status bar: battery, Wi-Fi and clock (added in this version) -->
+   <!-- Only EmulationStation builds of the Batocera family (Batocera, Knulli, ROCKNIX) have the stackpanel, batteryText and
+        networkIcon elements; they are the only ones that declare the "gamecarousel" feature. On EmulationStation-fcamod
+        (ArkOS...) this block is skipped and the frontend keeps its own clock. -->
+   <feature supported="gamecarousel">
    <view name="system, grid">
       <stackpanel name="xmb-indicators" extra="true">
          <pos>0.02 0.02</pos>
@@ -44,4 +48,5 @@
             <lineSpacing>1</lineSpacing>
          </clock>      </stackpanel>
    </view>
+   </feature>
 </theme>

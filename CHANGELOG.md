@@ -5,7 +5,8 @@
 Based on es-theme-xmb-fcamod by jovemlcxx, main branch of 2026-11-08.
 
 ### Added
-- Status bar drawn by the theme: battery level and icon, Wi-Fi, clock. Option *Status Bar*: Left or Centered Clock.
+- Status bar drawn by the theme: battery level and icon, Wi-Fi, clock. Option *Status Bar*: Left or Centered Clock
+  (Batocera, Knulli and ROCKNIX; see the README for ArkOS-type systems).
 - Animated wallpapers (60 fps), made from the original background video:
   Light Blue, Dark Blue, Dark Red, Orange, Gold, Green, Purple, Pink, Grey, White,
   and the gradients Ocean, Chocolate, Lava, Meadow, Love, Dusk, Northern Lights, Forest, Galaxy, Neon.
@@ -21,6 +22,12 @@ Based on es-theme-xmb-fcamod by jovemlcxx, main branch of 2026-11-08.
 
 ### Fixed
 - Footer: on wide screens the button texts touched their icons (16:9, 21:9 and the new wide formats).
+- EmulationStation-fcamod (ArkOS, dArkOS...): the status bar and the hiding of the frontend clock are limited to the
+  Batocera-family EmulationStation (Batocera, Knulli, ROCKNIX), so ArkOS-type systems keep their clock.
+
+### Tools
+- `tools/gen_ratio.py`: ratio given as 3/2, 3:2 or 1.5 (no code evaluation), help message, reminder of the lists to update.
+- `tools/README.md`: FFmpeg recipe of every wallpaper.
 
 ### Removed
 - Flat White and Flat Black icon styles.
