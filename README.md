@@ -53,8 +53,8 @@ Compared with the original theme (main branch of 2026-11-08):
 
 ## Install
 
-1. Download this repository (**Code → Download ZIP**) and unzip it. The ZIP folder is named
-   `es-theme-xmb-fcamod-plus-main`: rename it `es-theme-xmb-fcamod-plus`.
+1. Download the theme ZIP (`es-theme-xmb-fcamod-plus-v….zip`, not "Source code") from the [latest release](https://github.com/badcats72/es-theme-xmb-fcamod-plus/releases/latest)
+   and unzip it. You get a folder named `es-theme-xmb-fcamod-plus`.
 2. Copy the `es-theme-xmb-fcamod-plus` folder to the themes folder of your device:
 
    | System | Themes folder |
